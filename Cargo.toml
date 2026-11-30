@@ -17,7 +17,7 @@ directories = "6"
 futures     = "0.3"
 reqwest     = { version = "0.13", default-features = false, features = ["json", "rustls", "webpki-roots"] }
 ratatui     = "0.30"
-rusqlite    = { version = "0.40", features = ["bundled"] }
+rusqlite    = { version = "0.43", features = ["bundled"] }
 serde       = { version = "1", features = ["derive"] }
 serde_json  = "1"
 tokio       = { version = "1", features = ["full"] }
@@ -33,7 +33,7 @@ wiremock = "0.6"
 # OSC 11 detection on Windows reads the console input handle directly (see
 # src/termbg.rs). `ReadFile` lives behind Win32_System_IO, which
 # Win32_Storage_FileSystem does not imply.
-windows-sys = { version = "0.61.2", features = [
+windows-sys = { version = "0.101.0", features = [
     "Win32_Foundation",
     "Win32_Storage_FileSystem",
     "Win32_System_IO",
